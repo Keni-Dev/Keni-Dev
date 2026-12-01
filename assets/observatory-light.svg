@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="Kenny Ivan Zamora — The Mathematical Observatory (Light)">
+  <defs>
+    <radialGradient id="obsBgL" cx="76%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="#F7F5EE" />
+      <stop offset="55%" stop-color="#EBE9E0" />
+      <stop offset="100%" stop-color="#E2E0D6" />
+    </radialGradient>
+
+    <radialGradient id="sphereHaloL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.14" />
+      <stop offset="48%" stop-color="#9A7B3E" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#E7E5DC" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Burnished antique bronze metallic gradients for light parchment -->
+    <linearGradient id="bronzeMain" x1="12%" y1="6%" x2="88%" y2="94%">
+      <stop offset="0%" stop-color="#F7E3B0" />
+      <stop offset="22%" stop-color="#BC9448" />
+      <stop offset="48%" stop-color="#6B4D1C" />
+      <stop offset="74%" stop-color="#D4AF6A" />
+      <stop offset="92%" stop-color="#533B13" />
+      <stop offset="100%" stop-color="#9E7937" />
+    </linearGradient>
+
+    <linearGradient id="bronzeShadow" x1="88%" y1="10%" x2="12%" y2="90%">
+      <stop offset="0%" stop-color="#4A3410" />
+      <stop offset="35%" stop-color="#A8823D" />
+      <stop offset="62%" stop-color="#F2DDA5" />
+      <stop offset="82%" stop-color="#7B5A23" />
+      <stop offset="100%" stop-color="#3E2B0D" />
+    </linearGradient>
+
+    <linearGradient id="cobaltSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8AB0FF" />
+      <stop offset="35%" stop-color="#1D4ED8" />
+      <stop offset="72%" stop-color="#10296B" />
+      <stop offset="100%" stop-color="#5A87F2" />
+    </linearGradient>
+
+    <radialGradient id="coreSphereL" cx="50%" cy="50%" r="50%" fx="34%" fy="30%">
+      <stop offset="0%" stop-color="#EDF4FF" />
+      <stop offset="20%" stop-color="#76A1FF" />
+      <stop offset="52%" stop-color="#1D4ED8" />
+      <stop offset="84%" stop-color="#0E2563" />
+      <stop offset="100%" stop-color="#081336" />
+    </radialGradient>
+
+    <radialGradient id="goldOrbL" cx="50%" cy="50%" r="50%" fx="32%" fy="28%">
+      <stop offset="0%" stop-color="#FFF8DF" />
+      <stop offset="32%" stop-color="#D4AF6A" />
+      <stop offset="75%" stop-color="#75551E" />
+      <stop offset="100%" stop-color="#3A2709" />
+    </radialGradient>
+
+    <linearGradient id="accentRuleL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.9" />
+      <stop offset="55%" stop-color="#8C6D2E" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#151614" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="bronzeDrop" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#151614" flood-opacity="0.18" />
+    </filter>
+
+    <clipPath id="frameClipL">
+      <rect x="0" y="0" width="900" height="320" rx="16" />
+    </clipPath>
+
+    <clipPath id="coreClipL">
+      <circle cx="705" cy="158" r="24" />
+    </clipPath>
+
+    <path id="eclipticOrbitL" d="M 599 158 A 106 42 0 1 0 811 158 A 106 42 0 1 0 599 158" />
+    <path id="polarOrbitL" d="M 705 70 A 38 88 0 1 0 705 246 A 38 88 0 1 0 705 70" />
+    <path id="innerOrbitL" d="M 647 158 A 58 24 0 1 0 763 158 A 58 24 0 1 0 647 158" />
+  </defs>
+
+  <style><![CDATA[
+    .sans { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+    .arm {
+      stroke-dasharray: 100;
+      stroke-dashoffset: 100;
+      animation: drawFrame 2.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .arm-delay { animation-delay: 0.15s; }
+
+    .reveal-1 { opacity: 0; animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards; }
+    .reveal-2 { opacity: 0; animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.45s forwards; }
+    .reveal-3 { opacity: 0; animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.65s forwards; }
+    .reveal-4 { opacity: 0; animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.85s forwards; }
+
+    @keyframes drawFrame { to { stroke-dashoffset: 0; } }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .arm, .reveal-1, .reveal-2, .reveal-3, .reveal-4 {
+        animation: none !important;
+        opacity: 1 !important;
+        stroke-dashoffset: 0 !important;
+        transform: none !important;
+      }
+    }
+  ]]></style>
+
+  <g clip-path="url(#frameClipL)">
+    <rect x="0" y="0" width="900" height="320" fill="url(#obsBgL)" />
+    <circle cx="705" cy="158" r="185" fill="url(#sphereHaloL)" />
+
+    <!-- Vitruvian Graphite Hairlines -->
+    <g stroke="#151614" stroke-opacity="0.075" stroke-width="0.75" fill="none">
+      <line x1="0" y1="158" x2="900" y2="158" />
+      <line x1="344" y1="0" x2="344" y2="320" />
+      <line x1="556" y1="0" x2="556" y2="320" />
+      <line x1="705" y1="0" x2="705" y2="320" />
+      <path d="M 42 320 Q 344 125 900 54" stroke-opacity="0.055" />
+      <path d="M 0 68 Q 380 210 900 284" stroke-opacity="0.055" />
+    </g>
+
+    <!-- Soft parchment cast shadow under the 3D sphere -->
+    <ellipse cx="705" cy="276" rx="76" ry="9" fill="#151614" opacity="0.09" />
+
+    <!-- REALISTIC 3D BURNISHED-BRONZE ARMILLARY SPHERE -->
+    <g filter="url(#bronzeDrop)">
+      <line x1="628" y1="235" x2="782" y2="81" stroke="url(#bronzeShadow)" stroke-width="2" stroke-linecap="round" opacity="0.75" />
+      <circle cx="784" cy="79" r="3.2" fill="url(#goldOrbL)" />
+      <circle cx="626" cy="237" r="3.2" fill="url(#goldOrbL)" />
+
+      <!-- Outer Engraved Bronze Horizon Bezel -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 705 158" to="360 705 158" dur="72s" repeatCount="indefinite" />
+        <circle cx="705" cy="158" r="115" fill="none" stroke="url(#bronzeMain)" stroke-width="5.2" />
+        <circle cx="705" cy="158" r="118.2" fill="none" stroke="#FFF9E6" stroke-opacity="0.7" stroke-width="0.8" />
+        <circle cx="705" cy="158" r="111.8" fill="none" stroke="#3B290C" stroke-opacity="0.65" stroke-width="1" />
+        <circle cx="705" cy="158" r="115" fill="none" stroke="#2D1E07" stroke-opacity="0.55" stroke-width="3.6" stroke-dasharray="0.9 9.13" />
+        <circle cx="705" cy="158" r="106.5" fill="none" stroke="#151614" stroke-opacity="0.22" stroke-width="0.7" stroke-dasharray="1.5 7" />
+        <circle cx="705" cy="43" r="2.2" fill="#FFF4D0" />
+        <circle cx="705" cy="273" r="2.2" fill="#FFF4D0" />
+        <circle cx="590" cy="158" r="2.2" fill="#FFF4D0" />
+        <circle cx="820" cy="158" r="2.2" fill="#FFF4D0" />
+      </g>
+
+      <!-- BACK HALF Polar Gimbal -->
+      <g transform="rotate(24 705 158)">
+        <ellipse cx="705" cy="158" rx="38" ry="88" fill="none" stroke="url(#bronzeShadow)" stroke-width="3.2" opacity="0.58" />
+      </g>
+
+      <!-- BACK HALF Ecliptic Bronze Band -->
+      <g transform="rotate(-21 705 158)">
+        <path d="M 599 158 A 106 42 0 0 1 811 158" fill="none" stroke="url(#bronzeShadow)" stroke-width="5.6" opacity="0.62" />
+        <path d="M 599 158 A 106 42 0 0 1 811 158" fill="none" stroke="#362308" stroke-width="3.8" stroke-dasharray="1.2 11" opacity="0.4" />
+      </g>
+
+      <!-- BACK HALF Inner Cobalt Ring -->
+      <g transform="rotate(14 705 158)">
+        <path d="M 647 158 A 58 24 0 0 1 763 158" fill="none" stroke="url(#cobaltSteel)" stroke-width="2.2" opacity="0.55" />
+      </g>
+
+      <!-- 3D SAPPHIRE ENAMEL CORE SPHERE -->
+      <g>
+        <circle cx="705" cy="158" r="24" fill="url(#coreSphereL)" stroke="#10296B" stroke-opacity="0.5" stroke-width="0.9" />
+        <g clip-path="url(#coreClipL)" fill="none" stroke="#E8F0FF" stroke-opacity="0.34" stroke-width="0.75">
+          <ellipse cx="705" cy="158" rx="11" ry="24" />
+          <ellipse cx="705" cy="158" rx="20" ry="24" />
+          <ellipse cx="705" cy="158" rx="24" ry="8" />
+          <line x1="681" y1="158" x2="729" y2="158" />
+        </g>
+        <ellipse cx="697" cy="149" rx="6.5" ry="4" transform="rotate(-32 697 149)" fill="#FFFFFF" opacity="0.58" />
+        <circle cx="695" cy="147" r="1.8" fill="#FFFFFF" opacity="0.9" />
+      </g>
+
+      <!-- FRONT HALF Inner Cobalt Ring -->
+      <g transform="rotate(14 705 158)">
+        <path d="M 647 158 A 58 24 0 0 0 763 158" fill="none" stroke="url(#cobaltSteel)" stroke-width="2.6" />
+        <circle r="3.4" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="0.8">
+          <animateMotion dur="9s" repeatCount="indefinite">
+            <mpath href="#innerOrbitL" />
+          </animateMotion>
+        </circle>
+      </g>
+
+      <!-- FRONT HALF Ecliptic Bronze Band -->
+      <g transform="rotate(-21 705 158)">
+        <path d="M 599 158 A 106 42 0 0 0 811 158" fill="none" stroke="url(#bronzeMain)" stroke-width="6.2" stroke-linecap="round" />
+        <path d="M 599 158 A 106 42 0 0 0 811 158" fill="none" stroke="#FFF6D6" stroke-opacity="0.75" stroke-width="1" />
+        <path d="M 599 158 A 106 42 0 0 0 811 158" fill="none" stroke="#362308" stroke-width="4.2" stroke-dasharray="1.2 11" opacity="0.48" />
+        <circle r="4.8" fill="url(#goldOrbL)" stroke="#FFF5D4" stroke-opacity="0.8" stroke-width="0.6">
+          <animateMotion dur="17s" repeatCount="indefinite">
+            <mpath href="#eclipticOrbitL" />
+          </animateMotion>
+        </circle>
+      </g>
+
+      <!-- Orbiting Polar Beacon -->
+      <g transform="rotate(24 705 158)">
+        <circle r="3.1" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="0.7">
+          <animateMotion dur="13s" repeatCount="indefinite">
+            <mpath href="#polarOrbitL" />
+          </animateMotion>
+        </circle>
+      </g>
+    </g>
+
+    <text x="705" y="302" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.4" fill="#545650">
+      14.8433° N · 120.8114° E · UTC+8
+    </text>
+
+    <!-- Twin-Arm Mathematical Drafting Perimeter -->
+    <g fill="none">
+      <path class="arm" pathLength="100" d="M 22 298 L 22 22 L 878 22" stroke="rgba(21,22,20,0.38)" stroke-width="1.15" />
+      <path class="arm arm-delay" pathLength="100" d="M 878 22 L 878 298 L 22 298" stroke="rgba(21,22,20,0.38)" stroke-width="1.15" />
+      <g stroke="#8C6D2E" stroke-opacity="0.85" stroke-width="1">
+        <line x1="30" y1="36" x2="42" y2="36" />
+        <line x1="36" y1="30" x2="36" y2="42" />
+        <line x1="858" y1="284" x2="870" y2="284" />
+        <line x1="864" y1="278" x2="864" y2="290" />
+      </g>
+    </g>
+
+    <!-- Editorial Hero Typography -->
+    <g>
+      <g class="reveal-1">
+        <text x="54" y="76" class="mono" font-size="11" font-weight="600" letter-spacing="3.2" fill="#1D4ED8">
+          K / I / Z  ·  MATHEMATICAL OBSERVATORY
+        </text>
+        <rect x="54" y="88" width="230" height="1.2" fill="url(#accentRuleL)" />
+      </g>
+
+      <g class="reveal-2">
+        <text x="52" y="146" class="sans" font-size="42" font-weight="700" letter-spacing="-1.4" fill="#151614">
+          Kenny Ivan Zamora
+        </text>
+        <text x="54" y="178" class="sans" font-size="16" font-weight="500" fill="#2E302C">
+          BS Mathematics (CS)  ·  Systems, AI &amp; Mobile Engineering
+        </text>
+      </g>
+
+      <g class="reveal-3">
+        <text x="54" y="210" class="sans" font-size="13.5" fill="#4E504A">
+          Six shipped systems spanning AI cinema, typhoon-resilient IoT, orbital SAR radar,
+        </text>
+        <text x="54" y="230" class="sans" font-size="13.5" fill="#4E504A">
+          Bayesian mobile growth, enterprise web, and physics-informed neural networks.
+        </text>
+      </g>
+
+      <g class="reveal-4">
+        <rect x="54" y="250" width="224" height="28" rx="14" fill="#151614" />
+        <text x="166" y="268" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="#F4F3EE">
+          kennyivanzamora.vercel.app ↗
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

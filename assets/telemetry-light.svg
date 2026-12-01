@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 124" width="900" height="124" role="img" aria-label="GitHub Observatory Telemetry (light)">
+  <defs>
+    <clipPath id="barClip-light">
+      <rect x="470" y="54" width="402" height="9" rx="4.5" />
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .sans { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  ]]></style>
+
+  <rect x="0.5" y="0.5" width="899" height="123" rx="14" fill="#F3F1EA" stroke="rgba(21,22,20,0.14)" />
+
+  <text x="26" y="29" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.6" fill="#1D4ED8">GITHUB TELEMETRY · KENI-DEV</text>
+  <text x="872" y="29" text-anchor="end" class="mono" font-size="9.5" fill="#545650">AUTO-SYNCED VIA GITHUB ACTIONS</text>
+
+  <line x1="26" y1="40" x2="872" y2="40" stroke="rgba(21,22,20,0.14)" stroke-width="0.9" />
+
+  <g>
+    <text x="26" y="84" class="sans" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#151614">06</text>
+    <text x="26" y="104" class="mono" font-size="9.5" letter-spacing="1.1" fill="#545650">SHIPPED SYSTEMS</text>
+  </g>
+
+  <line x1="168" y1="54" x2="168" y2="104" stroke="rgba(21,22,20,0.14)" stroke-width="0.9" />
+
+  <g>
+    <text x="190" y="84" class="sans" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#151614">02</text>
+    <text x="190" y="104" class="mono" font-size="9.5" letter-spacing="1.1" fill="#545650">NATIONAL AWARDS</text>
+  </g>
+
+  <line x1="316" y1="54" x2="316" y2="104" stroke="rgba(21,22,20,0.14)" stroke-width="0.9" />
+
+  <g>
+    <text x="338" y="84" class="sans" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#151614">z&gt;4</text>
+    <text x="338" y="104" class="mono" font-size="9.5" letter-spacing="1.1" fill="#545650">COHORT VALIDATION</text>
+  </g>
+
+  <line x1="444" y1="54" x2="444" y2="104" stroke="rgba(21,22,20,0.14)" stroke-width="0.9" />
+
+  <rect x="470" y="54" width="402" height="9" rx="4.5" fill="rgba(21,22,20,0.08)" />
+  <g clip-path="url(#barClip-light)">
+    <rect x="470" y="54" width="193" height="9" fill="#1D4ED8" />
+    <rect x="663" y="54" width="113" height="9" fill="#8C6D2E" />
+    <rect x="776" y="54" width="48" height="9" fill="#7053BC" />
+    <rect x="824" y="54" width="48" height="9" fill="#0284C7" />
+  </g>
+
+  <g>
+    <circle cx="474" cy="84" r="3.5" fill="#1D4ED8" />
+    <text x="483" y="87.5" class="sans" font-size="11.5" font-weight="600" fill="#151614">TypeScript</text>
+    <text x="483" y="103" class="mono" font-size="9.5" fill="#545650">48%</text>
+
+    <circle cx="576" cy="84" r="3.5" fill="#8C6D2E" />
+    <text x="585" y="87.5" class="sans" font-size="11.5" font-weight="600" fill="#151614">Python</text>
+    <text x="585" y="103" class="mono" font-size="9.5" fill="#545650">28%</text>
+
+    <circle cx="678" cy="84" r="3.5" fill="#7053BC" />
+    <text x="687" y="87.5" class="sans" font-size="11.5" font-weight="600" fill="#151614">Swift</text>
+    <text x="687" y="103" class="mono" font-size="9.5" fill="#545650">12%</text>
+
+    <circle cx="780" cy="84" r="3.5" fill="#0284C7" />
+    <text x="789" y="87.5" class="sans" font-size="11.5" font-weight="600" fill="#151614">SQL / GLSL</text>
+    <text x="789" y="103" class="mono" font-size="9.5" fill="#545650">12%</text>
+  </g>
+</svg>

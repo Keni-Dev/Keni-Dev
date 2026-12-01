@@ -1,0 +1,38 @@
+name: Update Mathematical Observatory Telemetry
+
+on:
+  schedule:
+    # Runs daily at 00:00 UTC (08:00 AM PHT)
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-observatory:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Regenerate Observatory Telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: node scripts/update_telemetry.mjs
+
+      - name: Commit updated telemetry if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry-dark.svg assets/telemetry-light.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync observatory telemetry"
+            git push
+          fi

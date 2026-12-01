@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Live Mathematical Engineering Instruments — Ghost-Watch SAR, Brain Battle Z-Test, Saint-Venant PINN (Dark)">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0E121B" />
+      <stop offset="100%" stop-color="#090A0D" />
+    </linearGradient>
+
+    <linearGradient id="radarBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7AA2FF" stop-opacity="0" />
+      <stop offset="70%" stop-color="#7AA2FF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#DCE8FF" stop-opacity="0.95" />
+    </linearGradient>
+
+    <linearGradient id="gaussFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7AA2FF" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#7AA2FF" stop-opacity="0.01" />
+    </linearGradient>
+
+    <linearGradient id="pinnFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.01" />
+    </linearGradient>
+
+    <clipPath id="clipSar">
+      <rect x="16" y="48" width="256" height="108" rx="8" />
+    </clipPath>
+    <clipPath id="clipGauss">
+      <rect x="322" y="48" width="256" height="108" rx="8" />
+    </clipPath>
+    <clipPath id="clipPinn">
+      <rect x="628" y="48" width="256" height="108" rx="8" />
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .sans { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+    .radar-sweep { animation: sarSweep 6.4s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+    .gauss-pulse { animation: softBreath 4.2s ease-in-out infinite; }
+    .shock-move  { animation: shockGlide 5.6s ease-in-out infinite; }
+    .dash-flow   { animation: dashFlow 3.2s linear infinite; }
+
+    @keyframes sarSweep {
+      0%   { transform: translateX(-36px); }
+      50%  { transform: translateX(224px); }
+      100% { transform: translateX(-36px); }
+    }
+    @keyframes softBreath {
+      0%, 100% { opacity: 0.72; }
+      50%      { opacity: 1; }
+    }
+    @keyframes shockGlide {
+      0%   { transform: translateX(-18px); }
+      50%  { transform: translateX(24px); }
+      100% { transform: translateX(-18px); }
+    }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -24; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .radar-sweep, .gauss-pulse, .shock-move, .dash-flow {
+        animation: none !important;
+        transform: none !important;
+      }
+    }
+  ]]></style>
+
+  <!-- ==================== CARD I: GHOST-WATCH SAR ==================== -->
+  <g>
+    <rect x="0.5" y="0.5" width="287" height="219" rx="14" fill="url(#cardBg)" stroke="rgba(244,243,238,0.14)" />
+    <text x="16" y="28" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#9EC0FF">I · GHOST-WATCH SAR</text>
+    <text x="272" y="28" text-anchor="end" class="mono" font-size="9.5" fill="#8C93A6">C-BAND VV/VH</text>
+
+    <rect x="16" y="48" width="256" height="108" rx="8" fill="#07090F" stroke="rgba(244,243,238,0.10)" />
+    <g clip-path="url(#clipSar)">
+      <!-- Subtle orbital telemetry grid -->
+      <g stroke="rgba(244,243,238,0.06)" stroke-width="0.7">
+        <line x1="68" y1="48" x2="68" y2="156" />
+        <line x1="120" y1="48" x2="120" y2="156" />
+        <line x1="172" y1="48" x2="172" y2="156" />
+        <line x1="224" y1="48" x2="224" y2="156" />
+        <line x1="16" y1="84" x2="272" y2="84" />
+        <line x1="16" y1="120" x2="272" y2="120" />
+      </g>
+
+      <!-- Dark river channel -->
+      <path d="M 16 112 Q 86 84 148 106 T 272 96" fill="none" stroke="#13223D" stroke-width="18" />
+
+      <!-- Verified double-bounce concrete embankments (+7.8 dB) -->
+      <path d="M 32 96 Q 82 72 138 88" fill="none" stroke="#7AA2FF" stroke-width="3.2" stroke-linecap="round" />
+      <path d="M 196 92 Q 232 98 260 84" fill="none" stroke="#7AA2FF" stroke-width="3.2" stroke-linecap="round" />
+
+      <!-- Unbuilt ghost gap (0.2 dB) -->
+      <path d="M 146 90 Q 168 95 188 92" fill="none" stroke="#E85D4A" stroke-width="2.6" stroke-dasharray="4 4" stroke-linecap="round" />
+      <rect x="142" y="74" width="50" height="34" rx="4" fill="rgba(232,93,74,0.08)" stroke="#E85D4A" stroke-opacity="0.7" stroke-width="1" />
+      <text x="167" y="69" text-anchor="middle" class="mono" font-size="8" font-weight="600" fill="#FF8C7E">GAP 0.2dB</text>
+
+      <!-- Verified box -->
+      <rect x="40" y="68" width="90" height="36" rx="4" fill="rgba(122,162,255,0.08)" stroke="#7AA2FF" stroke-opacity="0.65" stroke-width="1" />
+      <text x="85" y="63" text-anchor="middle" class="mono" font-size="8" font-weight="600" fill="#9EC0FF">VERIFIED +7.8dB</text>
+
+      <!-- Sweeping orbital radar beam -->
+      <g class="radar-sweep">
+        <rect x="16" y="48" width="38" height="108" fill="url(#radarBeam)" />
+        <line x1="54" y1="48" x2="54" y2="156" stroke="#DCE8FF" stroke-width="1.5" />
+      </g>
+    </g>
+
+    <text x="16" y="182" class="sans" font-size="13.5" font-weight="600" fill="#F4F3EE">Orbital Flood-Dike Auditing</text>
+    <text x="16" y="200" class="mono" font-size="10" fill="#9DA3B2">DOST Champion · Senate Briefing</text>
+  </g>
+
+  <!-- ==================== CARD II: BRAIN BATTLE GAUSSIAN ==================== -->
+  <g>
+    <rect x="306.5" y="0.5" width="287" height="219" rx="14" fill="url(#cardBg)" stroke="rgba(244,243,238,0.14)" />
+    <text x="322" y="28" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#9EC0FF">II · COHORT Z-TEST</text>
+    <text x="578" y="28" text-anchor="end" class="mono" font-size="9.5" fill="#7AA2FF">z = 4.60</text>
+
+    <rect x="322" y="48" width="256" height="108" rx="8" fill="#07090F" stroke="rgba(244,243,238,0.10)" />
+    <g clip-path="url(#clipGauss)">
+      <!-- Axis -->
+      <line x1="334" y1="142" x2="566" y2="142" stroke="rgba(244,243,238,0.22)" stroke-width="1" />
+      <line x1="398" y1="58" x2="398" y2="142" stroke="rgba(244,243,238,0.14)" stroke-dasharray="3 4" />
+
+      <!-- Baseline distribution (z=0) -->
+      <path d="M 336 142 C 360 141 376 78 398 78 C 420 78 436 141 460 142 Z" fill="rgba(244,243,238,0.07)" />
+      <path d="M 336 142 C 360 141 376 78 398 78 C 420 78 436 141 460 142" fill="none" stroke="rgba(244,243,238,0.42)" stroke-width="1.4" stroke-dasharray="4 3" />
+
+      <!-- Shifted cohort lift (z=4.60) -->
+      <g class="gauss-pulse">
+        <path d="M 424 142 C 454 141 472 66 500 66 C 528 66 546 141 572 142 Z" fill="url(#gaussFill)" />
+        <path d="M 424 142 C 454 141 472 66 500 66 C 528 66 546 141 572 142" fill="none" stroke="#7AA2FF" stroke-width="2.4" />
+        <line x1="500" y1="66" x2="500" y2="142" stroke="#7AA2FF" stroke-width="1.1" stroke-dasharray="3 4" />
+        <circle cx="500" cy="66" r="6.5" fill="rgba(122,162,255,0.24)" />
+        <circle cx="500" cy="66" r="3" fill="#DCE8FF" />
+      </g>
+
+      <text x="398" y="152" text-anchor="middle" class="mono" font-size="8" fill="#8C93A6">z = 0</text>
+      <text x="500" y="152" text-anchor="middle" class="mono" font-size="8" font-weight="600" fill="#9EC0FF">p &lt; 0.0001</text>
+    </g>
+
+    <text x="322" y="182" class="sans" font-size="13.5" font-weight="600" fill="#F4F3EE">Brain Battle Growth Engine</text>
+    <text x="322" y="200" class="mono" font-size="10" fill="#9DA3B2">+613% D7 Retention · $0 → $1k MRR</text>
+  </g>
+
+  <!-- ==================== CARD III: DAM-BREAK PINN ==================== -->
+  <g>
+    <rect x="612.5" y="0.5" width="287" height="219" rx="14" fill="url(#cardBg)" stroke="rgba(244,243,238,0.14)" />
+    <text x="628" y="28" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#C4B5FD">III · SAINT-VENANT PINN</text>
+    <text x="884" y="28" text-anchor="end" class="mono" font-size="9.5" fill="#8C93A6">PYTORCH</text>
+
+    <rect x="628" y="48" width="256" height="108" rx="8" fill="#07090F" stroke="rgba(244,243,238,0.10)" />
+    <g clip-path="url(#clipPinn)">
+      <!-- Plot axes -->
+      <line x1="642" y1="142" x2="872" y2="142" stroke="rgba(244,243,238,0.22)" stroke-width="1" />
+      <line x1="642" y1="60" x2="642" y2="142" stroke="rgba(244,243,238,0.22)" stroke-width="1" />
+
+      <!-- Analytical Riemann step -->
+      <path d="M 642 74 L 700 74 Q 730 98 756 106 L 802 106 L 804 134 L 872 134" fill="none" stroke="rgba(244,243,238,0.42)" stroke-width="1.3" />
+
+      <!-- Lax-Wendroff Gibbs oscillations (dashed cobalt) -->
+      <path class="dash-flow" d="M 642 74 L 700 74 Q 730 98 756 106 L 774 106 L 780 98 L 786 113 L 792 94 L 798 117 L 804 134 L 872 134" fill="none" stroke="#60A5FA" stroke-width="1.3" stroke-dasharray="4 4" />
+
+      <!-- Smooth Adaptive PINN solution -->
+      <path d="M 642 74 L 700 74 Q 730 98 756 106 L 792 106 C 804 106 806 134 818 134 L 872 134 L 872 142 L 642 142 Z" fill="url(#pinnFill)" />
+      <path d="M 642 74 L 700 74 Q 730 98 756 106 L 792 106 C 804 106 806 134 818 134 L 872 134" fill="none" stroke="#A78BFA" stroke-width="2.4" />
+
+      <!-- Moving shock-front tracker -->
+      <g class="shock-move">
+        <line x1="804" y1="56" x2="804" y2="142" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 3" />
+        <circle cx="804" cy="118" r="6" fill="rgba(167,139,250,0.28)" />
+        <circle cx="804" cy="118" r="2.8" fill="#EDE9FE" />
+      </g>
+
+      <text x="652" y="67" class="mono" font-size="8" fill="#C4B5FD">h(x, t) · Smooth Shock Front</text>
+    </g>
+
+    <text x="628" y="182" class="sans" font-size="13.5" font-weight="600" fill="#F4F3EE">Dam-Break PDE Benchmark</text>
+    <text x="628" y="200" class="mono" font-size="10" fill="#9DA3B2">7,650 Rows · SHA256 Verified</text>
+  </g>
+</svg>
