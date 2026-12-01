@@ -11,55 +11,54 @@
 
   <rect x="0.5" y="0.5" width="899" height="123" rx="14" fill="#0B0E15" stroke="rgba(244,243,238,0.14)" />
 
+  <!-- Left Telemetry Metrics -->
   <text x="26" y="29" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.6" fill="#9EC0FF">GITHUB TELEMETRY · KENI-DEV</text>
-  <text x="872" y="29" text-anchor="end" class="mono" font-size="9.5" fill="#9DA3B2">AUTO-SYNCED VIA GITHUB ACTIONS</text>
+  <text x="872" y="29" text-anchor="end" class="mono" font-size="9.5" fill="#9DA3B2">AUTO-SYNCED 2026-12-01</text>
 
   <line x1="26" y1="40" x2="872" y2="40" stroke="rgba(244,243,238,0.14)" stroke-width="0.9" />
 
   <g>
-    <text x="26" y="84" class="sans" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#F4F3EE">06</text>
-    <text x="26" y="104" class="mono" font-size="9.5" letter-spacing="1.1" fill="#9DA3B2">SHIPPED SYSTEMS</text>
+    <text x="26" y="84" class="sans" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#F4F3EE">2,155</text>
+    <text x="26" y="104" class="mono" font-size="9.5" letter-spacing="1.1" fill="#9DA3B2">ANNUAL COMMITS</text>
   </g>
 
   <line x1="168" y1="54" x2="168" y2="104" stroke="rgba(244,243,238,0.14)" stroke-width="0.9" />
 
   <g>
-    <text x="190" y="84" class="sans" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#F4F3EE">02</text>
-    <text x="190" y="104" class="mono" font-size="9.5" letter-spacing="1.1" fill="#9DA3B2">NATIONAL AWARDS</text>
+    <text x="190" y="84" class="sans" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#F4F3EE">26</text>
+    <text x="190" y="104" class="mono" font-size="9.5" letter-spacing="1.1" fill="#9DA3B2">PUBLIC REPOS</text>
   </g>
 
   <line x1="316" y1="54" x2="316" y2="104" stroke="rgba(244,243,238,0.14)" stroke-width="0.9" />
 
   <g>
-    <text x="338" y="84" class="sans" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#F4F3EE">z&gt;4</text>
-    <text x="338" y="104" class="mono" font-size="9.5" letter-spacing="1.1" fill="#9DA3B2">COHORT VALIDATION</text>
+    <text x="338" y="84" class="sans" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#F4F3EE">5</text>
+    <text x="338" y="104" class="mono" font-size="9.5" letter-spacing="1.1" fill="#9DA3B2">STARS EARNED</text>
   </g>
 
   <line x1="444" y1="54" x2="444" y2="104" stroke="rgba(244,243,238,0.14)" stroke-width="0.9" />
 
+  <!-- Right Language Spectrum -->
   <rect x="470" y="54" width="402" height="9" rx="4.5" fill="rgba(244,243,238,0.08)" />
   <g clip-path="url(#barClip-dark)">
-    <rect x="470" y="54" width="193" height="9" fill="#7AA2FF" />
-    <rect x="663" y="54" width="113" height="9" fill="#D4AF6A" />
-    <rect x="776" y="54" width="48" height="9" fill="#A78BFA" />
-    <rect x="824" y="54" width="48" height="9" fill="#64D2FF" />
+    <rect x="470" y="54" width="157" height="9" fill="#7AA2FF" />
+    <rect x="627" y="54" width="129" height="9" fill="#D4AF6A" />
+    <rect x="756" y="54" width="79" height="9" fill="#A78BFA" />
+    <rect x="835" y="54" width="37" height="9" fill="#64D2FF" />
   </g>
 
   <g>
     <circle cx="474" cy="84" r="3.5" fill="#7AA2FF" />
-    <text x="483" y="87.5" class="sans" font-size="11.5" font-weight="600" fill="#F4F3EE">TypeScript</text>
-    <text x="483" y="103" class="mono" font-size="9.5" fill="#9DA3B2">48%</text>
-
+    <text x="483" y="87.5" class="sans" font-size="11.5" font-weight="600" fill="#F4F3EE">Python</text>
+    <text x="483" y="103" class="mono" font-size="9.5" fill="#9DA3B2">34%</text>
     <circle cx="576" cy="84" r="3.5" fill="#D4AF6A" />
-    <text x="585" y="87.5" class="sans" font-size="11.5" font-weight="600" fill="#F4F3EE">Python</text>
+    <text x="585" y="87.5" class="sans" font-size="11.5" font-weight="600" fill="#F4F3EE">TypeScript</text>
     <text x="585" y="103" class="mono" font-size="9.5" fill="#9DA3B2">28%</text>
-
     <circle cx="678" cy="84" r="3.5" fill="#A78BFA" />
-    <text x="687" y="87.5" class="sans" font-size="11.5" font-weight="600" fill="#F4F3EE">Swift</text>
-    <text x="687" y="103" class="mono" font-size="9.5" fill="#9DA3B2">12%</text>
-
+    <text x="687" y="87.5" class="sans" font-size="11.5" font-weight="600" fill="#F4F3EE">JavaScript</text>
+    <text x="687" y="103" class="mono" font-size="9.5" fill="#9DA3B2">17%</text>
     <circle cx="780" cy="84" r="3.5" fill="#64D2FF" />
-    <text x="789" y="87.5" class="sans" font-size="11.5" font-weight="600" fill="#F4F3EE">SQL / GLSL</text>
-    <text x="789" y="103" class="mono" font-size="9.5" fill="#9DA3B2">12%</text>
+    <text x="789" y="87.5" class="sans" font-size="11.5" font-weight="600" fill="#F4F3EE">HTML</text>
+    <text x="789" y="103" class="mono" font-size="9.5" fill="#9DA3B2">8%</text>
   </g>
 </svg>
